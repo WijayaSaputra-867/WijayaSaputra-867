@@ -102,46 +102,25 @@ Currently   : Building 12+ school systems, mentoring & learning Flutter
 <table>
   <tr>
     <td width="50%">
-      <h3>🤖 IT Helpdesk Ticketing System</h3>
-      <p>AI-integrated ticketing system for IT support with reCAPTCHA v3, real-time ticket tracking, and automated assignment using Laravel, React, and AI.</p>
+      <h3>🎯 ReFocus</h3>
+      <p>Aplikasi app blocker untuk melawan distraksi. Atur waktu distraksi dan pilih aplikasi yang mengganggu. Saat waktu habis, overlay blocker muncul dan cooldown berjalan sampai aplikasi bisa dibuka lagi. Waktu pemakaian dan cooldown dihitung bersama (shared budget) untuk semua aplikasi distraksi, lengkap dengan limit harian.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Open_Source-3DA639?style=flat-square&logo=opensourceinitiative&logoColor=white"/>
+      </p>
+      <a href="https://github.com/wijayasaputra-867/refocus"><img src="https://img.shields.io/badge/View%20Project-00f5c8?style=for-the-badge&logo=github&logoColor=black"/></a>
+    </td>
+    <td width="50%">
+      <h3>🦸 WebHero</h3>
+      <p>Platform belajar coding interaktif dan LMS gamifikasi untuk siswa SMK PPLG, ala Duolingo. Materinya dari HTML, CSS, JavaScript, PHP, database, sampai Laravel, dengan panel admin untuk guru mengelola course dan kurikulum.</p>
       <p>
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/AI_Powered-412991?style=flat-square&logo=openai&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
       </p>
-      <a href="https://github.com/WijayaSaputra-867"><img src="https://img.shields.io/badge/View%20Project-00f5c8?style=for-the-badge&logo=github&logoColor=black"/></a>
-    </td>
-    <td width="50%">
-      <h3>📍 Geo-QR Attendance</h3>
-      <p>Anti-fraud attendance system combining QR code scanning with geolocation validation. Prevents proxy attendance with location-based restrictions.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Geolocation-4285F4?style=flat-square&logo=google-maps&logoColor=white"/>
-        <img src="https://img.shields.io/badge/QR_Code-000000?style=flat-square&logo=qrcode&logoColor=white"/>
-      </p>
-      <a href="https://github.com/WijayaSaputra-867"><img src="https://img.shields.io/badge/View%20Project-00f5c8?style=for-the-badge&logo=github&logoColor=black"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>💰 Smart Tuition (SPP)</h3>
-      <p>Complete financial ecosystem for schools, tuition billing, payment tracking, automated receipts, and financial reporting dashboard.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Payment_Gateway-00C853?style=flat-square&logo=stripe&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-      </p>
-      <a href="https://github.com/WijayaSaputra-867"><img src="https://img.shields.io/badge/View%20Project-00f5c8?style=for-the-badge&logo=github&logoColor=black"/></a>
-    </td>
-    <td width="50%">
-      <h3>📷 FaceID Guest Book</h3>
-      <p>Visitor management system with facial recognition for automated check-in. Eliminates manual registration and provides real-time identity verification.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Face_Recognition-FF6B6B?style=flat-square&logo=opencv&logoColor=white"/>
-        <img src="https://img.shields.io/badge/REST_API-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-      </p>
-      <a href="https://github.com/WijayaSaputra-867"><img src="https://img.shields.io/badge/View%20Project-00f5c8?style=for-the-badge&logo=github&logoColor=black"/></a>
+      <a href="https://webhero.biz.id/"><img src="https://img.shields.io/badge/Live%20Demo-00f5c8?style=for-the-badge&logo=googlechrome&logoColor=black"/></a>
     </td>
   </tr>
 </table>
