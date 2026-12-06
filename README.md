@@ -103,7 +103,7 @@ Currently   : Building 12+ school systems, mentoring & learning Flutter
   <tr>
     <td width="50%">
       <h3>🎯 ReFocus</h3>
-      <p>Aplikasi app blocker untuk melawan distraksi. Atur waktu distraksi dan pilih aplikasi yang mengganggu. Saat waktu habis, overlay blocker muncul dan cooldown berjalan sampai aplikasi bisa dibuka lagi. Waktu pemakaian dan cooldown dihitung bersama (shared budget) untuk semua aplikasi distraksi, lengkap dengan limit harian.</p>
+      <p>A Flutter app blocker that helps you fight distractions. Set a distraction time budget and pick the apps that pull you away. When time runs out, a blocker overlay forces the app closed and a cooldown keeps it locked until it ends. Usage and cooldown are tracked as one shared budget across all distraction apps, with daily limits on top.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
         <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
@@ -113,14 +113,14 @@ Currently   : Building 12+ school systems, mentoring & learning Flutter
     </td>
     <td width="50%">
       <h3>🦸 WebHero</h3>
-      <p>Platform belajar coding interaktif dan LMS gamifikasi untuk siswa SMK PPLG, ala Duolingo. Materinya dari HTML, CSS, JavaScript, PHP, database, sampai Laravel, dengan panel admin untuk guru mengelola course dan kurikulum.</p>
+      <p>An interactive, gamified coding platform and LMS for vocational high school (SMK PPLG) students, inspired by Duolingo. It covers HTML, CSS, JavaScript, PHP, databases, and Laravel, with an admin panel for teachers to manage courses and curriculum.</p>
       <p>
         <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
         <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
         <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white"/>
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
       </p>
-      <a href="https://webhero.biz.id/"><img src="https://img.shields.io/badge/Live%20Demo-00f5c8?style=for-the-badge&logo=googlechrome&logoColor=black"/></a>
+      <a href="https://webhero.biz.id/"><img src="https://img.shields.io/badge/Live%20Demo-00f5c8?style=for-the-badge&logo=globe&logoColor=black"/></a>
     </td>
   </tr>
 </table>
